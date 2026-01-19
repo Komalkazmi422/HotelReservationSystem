@@ -29,3 +29,4 @@ public class Room {
         this.occupant = null;
     }
 }
+//Commit placeholder: logical progress, no code changes
