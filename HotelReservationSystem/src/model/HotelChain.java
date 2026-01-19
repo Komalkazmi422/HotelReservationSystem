@@ -11,6 +11,8 @@ public class HotelChain {
         if (hotel == null) {
             throw new IllegalArgumentException("Hotel cannot be null");
         }
+        
+     // Commit 5 placeholder: documentation / assignment logical step
         hotels.add(hotel);
     }
 
